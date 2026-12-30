@@ -1,0 +1,23 @@
+ môi trường và file tạm
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+ 
+# video, ảnh thử (nặng và có biển số thật)
+data/*
+!data/.gitkeep
+ 
+# model gốc, chỉ cần bản OpenVINO để chạy
+*.pt
+*.keras
+Models/CRNN_CTCLoss/saved_model/
+ 
+# khoá bí mật
+.env
+
+# thử nghiệm 
+steps/   
+/convert_models/  
+Models/yolo26s/best_int8_openvino_model/
+
+
